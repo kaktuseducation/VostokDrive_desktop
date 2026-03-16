@@ -1,0 +1,92 @@
+.desktop{
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between; 
+}
+
+#left{
+    margin-top: 55px;
+    width: 245px;
+    height: calc(100vh - 263px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#right{
+    margin-top: 55px;
+    width: 590px;
+    height: calc(100vh - 263px); 
+    display: flex; 
+    align-items: center;
+}
+
+#content{
+    border-radius: 35px;
+    overflow: hidden;
+    border: solid 4px #152430;
+    box-sizing: border-box;
+}
+
+#catalog{
+    width: 100%;
+    height: 75px;
+    background-color: #EC526C;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    font-family: Calibri;
+    font-weight: 700;
+    font-size: 23px;
+    letter-spacing: 1.33px;
+    transition: all 0.3s ease;
+    opacity: 1;
+}
+
+#catalog:hover{
+    filter: saturate(150%) brightness(80%);
+}
+
+#description{
+    width: 100%;
+    height: 200px;
+    background-color: #15242F;
+    border-radius: 35px;
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#description p{
+    font-family: Calibri;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+    user-select: text;
+
+}
+
+#phone_number{
+    color: #EC526C;
+    font-weight: 700;
+}
+
+#email{
+    color: #9FA3A7;
+}
+
+video{
+    width: 100%;
+}
+
+#under_video{
+   font-family: Calibri;
+   font-size: 20px;  
+   letter-spacing: 1.33px;
+   color: #9FA3A7;
+   margin-left: 50px;
+   margin-top: 10px;
+   margin-bottom: 25px;
+}
